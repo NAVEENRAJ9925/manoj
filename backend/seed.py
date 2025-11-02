@@ -144,7 +144,7 @@ async def seed_database():
     print("Email: admin@crm.com")
     print("Password: admin123")
     
-    client.close()
+    mongo_client.close()
 
 if __name__ == "__main__":
     asyncio.run(seed_database())
